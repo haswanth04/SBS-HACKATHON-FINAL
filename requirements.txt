@@ -1,0 +1,31 @@
+# Web Framework & Server
+fastapi[standard]==0.115.2
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+
+# Database
+SQLAlchemy==2.0.35
+
+# Authentication & Security
+passlib[bcrypt]==1.7.4
+PyJWT==2.9.0
+
+# Environment & Configuration
+python-dotenv==1.0.1
+
+# Data Processing
+pandas==2.2.3
+numpy==2.1.2
+
+# Machine Learning
+scikit-learn==1.5.2
+nltk==3.9.1
+
+# Frontend
+streamlit==1.39.0
+
+# HTTP Client
+requests==2.32.3
+
+# AI/LLM Integration
+google-genai==0.3.0

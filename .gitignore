@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment / secrets
+*.env
+
+# VS Code
+.vscode/
+.settings/
+
+# mac / windows system files
+.DS_Store
+Thumbs.db
+
+# SQLite DB files
+*.db
+*.db-shm
+*.db-wal
+
+# Model artifacts
+backend/artifacts/
+!backend/artifacts/.gitkeep   # keep folder if needed
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pip cache
+pip-wheel-metadata/
